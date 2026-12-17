@@ -1,2 +1,2 @@
-# safer-mcgill
+# safer-mcgillstudents
 SAFER McGill Students
